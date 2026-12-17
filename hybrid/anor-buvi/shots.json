@@ -1,0 +1,97 @@
+{
+  "title": "Anor buvi va o'g'irlangan tort",
+  "captions": true,
+  "voices": {"NARR": "", "ANOR": "", "OLMA": "", "POMI": ""},
+  "music": [{"mood": "playful", "intensity": 0.5, "end": 0.42}, {"mood": "tension", "intensity": 0.5, "end": 0.78}, {"mood": "hopeful", "intensity": 0.55, "end": 1.0}],
+  "shots": [
+    {"id": "s01", "bg": "B_05_sky", "dur": 2.4, "cam": {"from": [1.25, 0.5, 0.35], "to": [1.05, 0.5, 0.6]},
+     "fx": [{"type": "sparkle", "x": 0.5, "y": 0.3, "r": 0.3, "n": 22, "dur": 2.2, "at": 0.2}],
+     "title": {"lines": ["ANOR BUVI", "VA O'G'IRLANGAN TORT"], "size": 96, "y": 0.34, "at": 0.15},
+     "say": {"who": "NARR", "text": "Bugun Olmachaning tug'ilgan kuni!", "at": 0.3}, "captions": false,
+     "sfx": [{"at": 0.15, "name": "shimmer", "gain": -12}, {"at": 0.15, "name": "pop", "gain": -6}]},
+
+    {"id": "s02", "bg": "B_01_hovli_wide", "dur": 2.0, "enter": "whip", "cam": {"from": [1.15, 0.5, 0.62], "to": [1.3, 0.55, 0.68]},
+     "layers": [{"s": "OLMA_01_happy", "x": 0.55, "y": 0.93, "h": 0.30, "hop": 0.06, "hop_hz": 2.2, "talk": false}],
+     "say": {"who": "NARR", "text": "U roppa-rosa yetti yoshga to'ldi."},
+     "sfx": [{"at": 0, "name": "whoosh", "gain": -10}]},
+
+    {"id": "s03", "bg": "B_01_hovli_wide", "dur": 2.2, "cam": {"from": [1.35, 0.35, 0.66], "to": [1.35, 0.6, 0.66]},
+     "layers": [{"s": "ANOR_02_tray", "x": 0.18, "y": 0.92, "h": 0.33, "walk": true, "to": {"x": 0.62}}],
+     "say": {"who": "NARR", "text": "Anor buvi dasturxonni bezadi."},
+     "sfx": [{"at": 0.1, "name": "footstep", "gain": -16}, {"at": 0.5, "name": "footstep", "gain": -16}, {"at": 0.9, "name": "footstep", "gain": -16}, {"at": 1.3, "name": "footstep", "gain": -16}]},
+
+    {"id": "s04", "bg": "B_02_sori_close", "dur": 2.0, "punch": true, "cam": {"from": [1.0, 0.42, 0.62], "to": [1.35, 0.42, 0.66]},
+     "layers": [{"s": "CAKE_full", "x": 0.42, "y": 0.69, "h": 0.17, "enter": "pop", "at": 0.15, "prop": true, "breathe": false}],
+     "fx": [{"type": "sparkle", "x": 0.42, "y": 0.6, "r": 0.16, "n": 16, "at": 0.25, "dur": 1.4}],
+     "say": {"who": "NARR", "text": "O'rtada esa katta, shirin tort!"},
+     "sfx": [{"at": 0.15, "name": "pop", "gain": -4}, {"at": 0.25, "name": "ding", "gain": -10}]},
+
+    {"id": "s05", "bg": "B_02_sori_close", "dof": 9, "dur": 2.0, "cam": {"from": [1.45, 0.5, 0.62], "to": [1.6, 0.5, 0.6]},
+     "layers": [{"s": "ANOR_01_neutral", "x": 0.5, "y": 1.02, "h": 0.62, "talk": true}],
+     "say": {"who": "ANOR", "text": "Choy damlab chiqaman. Tortga tegmanglar!"}},
+
+    {"id": "s06", "bg": "B_03_wall", "dur": 2.0, "enter": "whip", "cam": {"from": [1.2, 0.4, 0.7], "to": [1.2, 0.62, 0.7]},
+     "layers": [{"s": "POMI_01_sneak", "x": 0.12, "y": 0.97, "h": 0.5, "walk": true, "walk_hz": 2.0, "to": {"x": 0.7}}],
+     "say": {"who": "NARR", "text": "Shu payt devor ortidan qo'shni bola Pomidor keldi."},
+     "sfx": [{"at": 0, "name": "whoosh", "gain": -10}, {"at": 0.2, "name": "tick", "gain": -14}, {"at": 0.6, "name": "tick", "gain": -14}, {"at": 1.0, "name": "tick", "gain": -14}]},
+
+    {"id": "s07", "bg": "B_03_wall", "dof": 10, "dur": 1.4, "punch": true, "cam": {"from": [2.6, 0.5, 0.56], "to": [2.9, 0.5, 0.55]},
+     "layers": [{"s": "POMI_01_sneak", "x": 0.5, "y": 0.97, "h": 0.5, "talk": true}],
+     "say": {"who": "POMI", "text": "Hi-hi... hech kim ko'rmayapti."},
+     "sfx": [{"at": 0, "name": "hit", "gain": -12}]},
+
+    {"id": "s08", "bg": "B_02_sori_close", "dur": 1.5, "cam": {"from": [1.25, 0.45, 0.62], "to": [1.15, 0.45, 0.62]},
+     "layers": [{"s": "CAKE_full", "x": 0.42, "y": 0.69, "h": 0.17, "until": 0.55, "prop": true, "breathe": false},
+                {"s": "POMI_02_cake", "x": 1.25, "y": 0.98, "h": 0.55, "flip": false, "at": 0.35, "walk": true, "walk_hz": 5, "to": {"x": -0.35, "t0": 0.35, "t1": 1.35, "linear": true}, "z": 2}],
+     "fx": [{"type": "speed", "at": 0.35, "dur": 1.0}, {"type": "flash", "at": 0.55}],
+     "sfx": [{"at": 0.35, "name": "whoosh", "gain": -4}, {"at": 0.55, "name": "swish", "gain": -6}]},
+
+    {"id": "s09", "bg": "B_02_sori_close", "dof": 8, "dur": 2.0, "punch": true, "cam": {"from": [1.5, 0.5, 0.66], "to": [1.65, 0.5, 0.64]},
+     "layers": [{"s": "OLMA_02_cry", "x": 0.5, "y": 1.02, "h": 0.58, "talk": true}],
+     "fx": [{"type": "shake", "at": 0, "dur": 0.5, "amp": 18}],
+     "say": {"who": "OLMA", "text": "Tortim! Tortim yo'qoldi!"},
+     "sfx": [{"at": 0, "name": "impact", "gain": -12}]},
+
+    {"id": "s10", "bg": "B_04_doorway", "dur": 1.6, "enter": "whip", "cam": {"from": [1.3, 0.5, 0.62], "to": [1.45, 0.5, 0.62]},
+     "layers": [{"s": "ANOR_04_surprised", "x": 0.5, "y": 0.86, "h": 0.42, "enter": "pop", "talk": true}],
+     "say": {"who": "ANOR", "text": "Voy, nima bo'ldi?!"},
+     "sfx": [{"at": 0, "name": "whoosh", "gain": -10}, {"at": 0.05, "name": "pop", "gain": -8}]},
+
+    {"id": "s11", "bg": "B_01_hovli_wide", "dof": 6, "dur": 1.6, "cam": {"from": [1.5, 0.45, 0.7], "to": [1.6, 0.48, 0.7]},
+     "layers": [{"s": "OLMA_03_point", "x": 0.42, "y": 0.95, "h": 0.36, "talk": true}],
+     "say": {"who": "OLMA", "text": "Pomidor olib qochdi!"},
+     "sfx": [{"at": 0, "name": "swish", "gain": -10}]},
+
+    {"id": "s12", "bg": "B_03_wall", "dur": 2.0, "punch": true, "cam": {"from": [1.35, 0.5, 0.66], "to": [1.6, 0.5, 0.6]},
+     "layers": [{"s": "POMI_03_caught", "x": 0.5, "y": 0.98, "h": 0.52, "talk": true}],
+     "say": {"who": "POMI", "text": "M-men emas... men hech narsa olmadim!"},
+     "sfx": [{"at": 0, "name": "hit", "gain": -8}]},
+
+    {"id": "s13", "bg": "B_04_doorway", "dof": 9, "dur": 1.8, "punch": true, "cam": {"from": [1.9, 0.5, 0.5], "to": [2.15, 0.5, 0.47]},
+     "layers": [{"s": "ANOR_03_angry", "x": 0.5, "y": 0.98, "h": 0.55, "talk": true}],
+     "fx": [{"type": "shake", "at": 0.05, "dur": 0.35, "amp": 14}],
+     "say": {"who": "ANOR", "text": "Unda yuzingdagi krem nima?!"},
+     "sfx": [{"at": 0, "name": "stinger", "gain": -12}]},
+
+    {"id": "s14", "bg": "B_03_wall", "dof": 10, "dur": 1.8, "cam": {"from": [2.2, 0.5, 0.5], "to": [3.2, 0.48, 0.47], "ease": "out"}, "freeze_at": 0.45,
+     "layers": [{"s": "POMI_03_caught", "x": 0.5, "y": 0.98, "h": 0.52}],
+     "say": {"who": "NARR", "text": "Qo'lga tushdi!", "at": 0.5},
+     "sfx": [{"at": 0.45, "name": "freeze", "gain": -8}]},
+
+    {"id": "s15", "bg": "B_03_wall", "dur": 2.2, "cam": {"from": [1.5, 0.5, 0.62], "to": [1.4, 0.5, 0.64]},
+     "layers": [{"s": "POMI_04_sorry", "x": 0.5, "y": 0.98, "h": 0.52, "talk": true}],
+     "say": {"who": "POMI", "text": "Kechirasiz, buvijon... mana, qaytarib berdim."}},
+
+    {"id": "s16", "bg": "B_02_sori_close", "dur": 2.6, "cam": {"from": [1.3, 0.5, 0.72], "to": [1.08, 0.5, 0.68]},
+     "layers": [{"s": "OLMA_05_eat", "x": 0.27, "y": 1.0, "h": 0.33, "hop": 0.025, "hop_hz": 1.6},
+                {"s": "POMI_05_eat", "x": 0.5, "y": 1.03, "h": 0.3, "z": 1},
+                {"s": "ANOR_05_laugh", "x": 0.73, "y": 0.99, "h": 0.44, "talk": true, "z": -1}],
+     "fx": [{"type": "sparkle", "x": 0.5, "y": 0.62, "r": 0.4, "n": 24, "at": 0.1, "dur": 2.4}],
+     "say": {"who": "ANOR", "text": "Tort hammaga yetadi, bolalarim!"},
+     "sfx": [{"at": 0.1, "name": "shimmer", "gain": -14}]},
+
+    {"id": "s17", "bg": "B_05_sky", "dur": 2.4, "cam": {"from": [1.05, 0.5, 0.6], "to": [1.3, 0.5, 0.4]}, "fade_out": 0.6,
+     "say": {"who": "NARR", "text": "Chunki baham ko'rilgan tort doim shirinroq."},
+     "sfx": [{"at": 0.2, "name": "ding", "gain": -14}]}
+  ]
+}
