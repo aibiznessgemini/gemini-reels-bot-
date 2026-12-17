@@ -25,7 +25,7 @@ def req(method, path, body=None, raw=False):
         return e.code, e.headers.get("Content-Type", ""), e.read()
 
 
-def tts(text, voice_id, out, language="uz"):
+def tts(text, voice_id, out, language="uz", pitch=0):
     code, ct, data = req("POST", "/v1/tts", {"text": text, "language": language, "voice_id": voice_id})
     if code == 202:
         st = json.loads(data)["status_url"]
@@ -42,8 +42,10 @@ def tts(text, voice_id, out, language="uz"):
         raise SystemExit(f"tts error {code}: {data[:400]!r}")
     tmp = out + ".src"; open(tmp, "wb").write(data)
     # trim leading/trailing silence, 48 kHz mono wav
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-af",
-                    "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse",
+    af = "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse"
+    if pitch:                                   # semitones, keeps tempo
+        r = 2 ** (pitch / 12); af += f",aresample=48000,asetrate={48000 * r:.0f},aresample=48000,atempo={1 / r:.5f}"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-af", af,
                     "-ac", "1", "-ar", "48000", out], check=True)
     os.remove(tmp)
 
@@ -61,11 +63,12 @@ def main():
         if not say: continue
         vid = film["voices"].get(say["who"])
         if not vid: raise SystemExit(f"no voice id for {say['who']} in shots.json voices")
-        h = hashlib.sha1(f"{vid}|{say['text']}".encode()).hexdigest()
+        pitch = film.get("voice_pitch", {}).get(say["who"], 0)
+        h = hashlib.sha1(f"{vid}|{pitch}|{say['text']}".encode()).hexdigest()
         out = os.path.join(P, "voice", s["id"] + ".wav")
         if C.get(s["id"]) == h and os.path.exists(out): continue
         print(f"{s['id']} {say['who']}: {say['text']}", flush=True)
-        tts(say["text"], vid, out, a.lang); C[s["id"]] = h
+        tts(say["text"], vid, out, a.lang, pitch); C[s["id"]] = h
         json.dump(C, open(cache, "w"), indent=1)
 
 

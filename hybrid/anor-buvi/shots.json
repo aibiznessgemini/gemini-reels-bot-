@@ -1,7 +1,8 @@
 {
   "title": "Anor buvi va o'g'irlangan tort",
   "captions": true,
-  "voices": {"NARR": "", "ANOR": "", "OLMA": "", "POMI": ""},
+  "voices": {"NARR": "voice_8bae02c6-d078-4757-9d62-0fce6da23cf7", "ANOR": "voice_2785aabd-21b5-4cc7-9845-2230186ef7d9", "OLMA": "voice_7b350d91-4e56-4bc3-869c-8cd6ba646c3c", "POMI": "voice_5e592ada-eca8-42e3-98fa-469c1c8fc999"},
+  "voice_pitch": {"OLMA": 4, "POMI": 2.5, "ANOR": -1},
   "music": [{"mood": "playful", "intensity": 0.5, "end": 0.42}, {"mood": "tension", "intensity": 0.5, "end": 0.78}, {"mood": "hopeful", "intensity": 0.55, "end": 1.0}],
   "shots": [
     {"id": "s01", "bg": "B_05_sky", "dur": 2.4, "cam": {"from": [1.25, 0.5, 0.35], "to": [1.05, 0.5, 0.6]},
